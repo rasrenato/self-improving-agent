@@ -1,14 +1,17 @@
-# self-improvement
+# self-improving-agent
 
-Self-improvement skill for OpenClaw. It captures learnings, errors, and feature requests to support continuous improvement across sessions.
+Lean self-improvement foundation for OpenClaw-first operators.
 
-## Attribution
+This fork is being adapted for a solo/operator-first Flow stack.
 
-Remade for OpenClaw from the original repo:
+## Current direction
 
-- https://github.com/pskoett/pskoett-ai-skills
-- https://github.com/pskoett/pskoett-ai-skills/tree/main/skills/self-improvement
+- reduce generic overhead
+- keep OpenClaw/workspace focus
+- capture only high-value learnings
+- promote learnings into durable operational assets
 
-## Main File
+## Main files
 
 - `SKILL.md`
+- `docs-flow-lean-plan.md`
